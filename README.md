@@ -12,4 +12,4 @@ Doing
 - nationality, phone number
 - weight, height, gender, name, image
 - nationality, race
-- not minor
+- not minor, not elder
